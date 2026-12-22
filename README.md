@@ -8,7 +8,7 @@ This project uses Excel, SQL, Power BI, and Tableau to transform raw e-commerce 
 
 ## Dashboard
 
-![E-commerce Sales Dashboard](Images/PowerBI_Dashboard.png)
+![E-commerce Sales Dashboard](Ecommerce_Dashboard.png)
 
 ## Objectives
 
