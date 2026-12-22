@@ -23,7 +23,9 @@ The E-commerce Sales Dashboard is a data visualization project designed to analy
 
 ## Dashboard Preview
 
-"C:\Users\abiji\OneDrive\Pictures\Screenshots\Screenshot 2026-12-22 150959.png"
+## Dashboard Preview
+
+![E-commerce Sales Dashboard](Screenshot%202026-12-22%20150959.png)
 
 ## Tools & Technologies
 
