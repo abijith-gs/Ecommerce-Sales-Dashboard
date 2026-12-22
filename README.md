@@ -2,7 +2,7 @@
 
 ## Dashboard
 
-![E-commerce Sales Dashboard](Images/PowerBI_Dashboard.png)
+![E-commerce Sales Dashboard](Screenshot%202026-12-22%20150959.png)
 
 ## Project Overview
 
