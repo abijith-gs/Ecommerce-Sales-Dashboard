@@ -1,6 +1,6 @@
 # E-commerce Sales Dashboard
 
-## Dashboard Preview
+## Dashboard
 
 ![E-commerce Sales Dashboard](Images/PowerBI_Dashboard.png)
 
