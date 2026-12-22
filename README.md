@@ -1,14 +1,14 @@
 # E-commerce Sales Dashboard
 
-## Dashboard
-
-![E-commerce Sales Dashboard](Screenshot%202026-12-22%20150959.png)
-
 ## Project Overview
 
 The E-commerce Sales Dashboard is a data analytics and visualization project developed to analyze sales performance, profitability, customer behavior, and business trends.
 
 This project uses Excel, SQL, Power BI, and Tableau to transform raw e-commerce data into meaningful insights and support data-driven business decisions.
+
+## Dashboard
+
+![E-commerce Sales Dashboard](Images/PowerBI_Dashboard.png)
 
 ## Objectives
 
